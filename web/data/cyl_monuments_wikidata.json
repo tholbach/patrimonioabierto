@@ -2874,7 +2874,7 @@
       "en",
       "es"
     ],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Monasterio%20de%20San%20Juan%20de%20Ortega%20%28Burgos%29.JPG"
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Monast%C3%A8re%20San%20Juan%20Ortega.jpg"
   },
   {
     "jcyl_id": 1512,
@@ -10780,8 +10780,10 @@
     "already_linked": true,
     "wikidata_conflict": false,
     "has_wikidata_image": true,
-    "has_wikipedia_article": false,
-    "wikipedia_langs": [],
+    "has_wikipedia_article": true,
+    "wikipedia_langs": [
+      "es"
+    ],
     "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Castillete%20del%20pozo%20Ibarra%20en%20Ci%C3%B1era%20%28Le%C3%B3n%29%2C%20Espa%C3%B1a.jpg"
   },
   {
@@ -14060,7 +14062,7 @@
     "has_wikidata_image": true,
     "has_wikipedia_article": false,
     "wikipedia_langs": [],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cubillo%20de%20ojeda%2006.jpg"
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/CubillodeOjedaiglesia.jpeg"
   },
   {
     "jcyl_id": 6950,
@@ -17650,10 +17652,10 @@
     "wikidata_qid": "Q141501146",
     "already_linked": true,
     "wikidata_conflict": false,
-    "has_wikidata_image": false,
+    "has_wikidata_image": true,
     "has_wikipedia_article": false,
     "wikipedia_langs": [],
-    "image_url": null
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20060706-Alba%20de%20Tormes%20edited.jpg"
   },
   {
     "jcyl_id": 8461,
@@ -18947,7 +18949,7 @@
     "wikipedia_langs": [
       "es"
     ],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PuenteMocho%20Ledesma.jpg"
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Puente%20mocho%20de%20Ledesma--1.JPG"
   },
   {
     "jcyl_id": 9294,
@@ -19024,10 +19026,10 @@
     "wikidata_qid": "Q141501148",
     "already_linked": true,
     "wikidata_conflict": false,
-    "has_wikidata_image": false,
+    "has_wikidata_image": true,
     "has_wikipedia_article": false,
     "wikipedia_langs": [],
-    "image_url": null
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Miranda%20del%20Castanar%20eljabalirosa%20edited.JPG"
   },
   {
     "jcyl_id": 9351,
@@ -19240,7 +19242,7 @@
     "has_wikidata_image": true,
     "has_wikipedia_article": false,
     "wikipedia_langs": [],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1arandilla%2C%20Iglesia%2C%20Interior.jpg"
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1arandilla%2C%20Iglesia.jpg"
   },
   {
     "jcyl_id": 9473,
@@ -20344,10 +20346,10 @@
     "wikidata_qid": "Q141501123",
     "already_linked": true,
     "wikidata_conflict": false,
-    "has_wikidata_image": false,
+    "has_wikidata_image": true,
     "has_wikipedia_article": false,
     "wikipedia_langs": [],
-    "image_url": null
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20felices%20de%20los%20gallegos%20-%203923609545.jpg"
   },
   {
     "jcyl_id": 10216,
@@ -26181,8 +26183,10 @@
     "already_linked": true,
     "wikidata_conflict": false,
     "has_wikidata_image": false,
-    "has_wikipedia_article": false,
-    "wikipedia_langs": [],
+    "has_wikipedia_article": true,
+    "wikipedia_langs": [
+      "es"
+    ],
     "image_url": null
   },
   {
@@ -41427,10 +41431,10 @@
     "wikidata_qid": "Q141501149",
     "already_linked": true,
     "wikidata_conflict": false,
-    "has_wikidata_image": false,
+    "has_wikidata_image": true,
     "has_wikipedia_article": false,
     "wikipedia_langs": [],
-    "image_url": null
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20210917%20145723%20Villanueva%20del%20Conde.jpg"
   },
   {
     "jcyl_id": 718959,
@@ -41626,7 +41630,7 @@
     "wikipedia_langs": [
       "es"
     ],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cortina%20edu2.jpg"
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Torre%20de%20Guadramiro.jpg"
   },
   {
     "jcyl_id": 814155,
@@ -50006,8 +50010,10 @@
     "already_linked": true,
     "wikidata_conflict": false,
     "has_wikidata_image": true,
-    "has_wikipedia_article": false,
-    "wikipedia_langs": [],
+    "has_wikipedia_article": true,
+    "wikipedia_langs": [
+      "es"
+    ],
     "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Riolago%2002%20by-dpc.jpg"
   },
   {
