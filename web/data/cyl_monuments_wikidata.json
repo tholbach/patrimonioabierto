@@ -30129,7 +30129,7 @@
       "en",
       "es"
     ],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Penafiel-Espana0011.JPG"
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1afiel%20-%20Plaza%20del%20coso%20-%2020110210a.jpg"
   },
   {
     "jcyl_id": 15077,
@@ -34945,6 +34945,25 @@
     "reference_url": "https://servicios.jcyl.es/pweb/datosGIS.do?tipo=inmueble&numero=56357",
     "wikidata_qid": "Q141360921",
     "already_linked": true,
+    "wikidata_conflict": false,
+    "has_wikidata_image": false,
+    "has_wikipedia_article": false,
+    "wikipedia_langs": [],
+    "image_url": null
+  },
+  {
+    "jcyl_id": 59138,
+    "name": "Dolmen de Cubillejo",
+    "category": "ARTE RUPESTRE",
+    "protection_date": "1985-06-25",
+    "lat": 42.12397,
+    "lon": -3.514932,
+    "municipality": "Mecerreyes",
+    "municipality_ine_code_p772": "09208",
+    "province": "Burgos",
+    "reference_url": "https://servicios.jcyl.es/pweb/datosGIS.do?tipo=inmueble&numero=59138",
+    "wikidata_qid": null,
+    "already_linked": false,
     "wikidata_conflict": false,
     "has_wikidata_image": false,
     "has_wikipedia_article": false,

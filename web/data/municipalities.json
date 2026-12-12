@@ -495,7 +495,7 @@
     "linked_count": 1
   },
   {
-    "name": "Alcocero de Mola",
+    "name": "Alcocero",
     "province": "Burgos",
     "ine_code_p772": "09010",
     "lat": 42.473578,
@@ -15896,7 +15896,7 @@
       -3.50054,
       42.129803
     ],
-    "monument_count": 0,
+    "monument_count": 1,
     "linked_count": 0
   },
   {
