@@ -9802,7 +9802,7 @@
   },
   {
     "jcyl_id": 4564,
-    "name": "Las Medulas",
+    "name": "Las Médulas",
     "category": "ZONA ARQUEOLÓGICA",
     "protection_date": "2007-07-26",
     "lat": 42.458865,
@@ -23602,13 +23602,15 @@
     "municipality_ine_code_p772": "40195",
     "province": "Segovia",
     "reference_url": "https://servicios.jcyl.es/pweb/datosGIS.do?tipo=inmueble&numero=12025",
-    "wikidata_qid": "Q43177366",
+    "wikidata_qid": "Q5979966",
     "already_linked": true,
     "wikidata_conflict": false,
     "has_wikidata_image": true,
-    "has_wikipedia_article": false,
-    "wikipedia_langs": [],
-    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Duraton%20visigodos%20necropolis.JPG"
+    "has_wikipedia_article": true,
+    "wikipedia_langs": [
+      "es"
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Duraton%20Confluenta%20Los%20Mercados%2004.JPG"
   },
   {
     "jcyl_id": 12039,
